@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#220e18">
+  <meta name="description" content="徐华康的婚礼邀请。诚邀亲爱的家人与朋友，共同见证幸福时刻。">
+  <title>徐华康的婚礼邀请 · 以爱之名，共赴余生</title>
+  <link rel="icon" type="image/svg+xml" href="assets/mark.svg">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="cinematic.css">
+  <script src="wedding.config.js" defer></script>
+  <script src="app.js" defer></script>
+  <script src="cinematic.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner container">
+      <a class="brand" href="#home" aria-label="返回婚礼邀请首页"><span class="brand-seal" aria-hidden="true">囍</span><span><strong data-couple-short>徐华康的婚礼</strong><small>A day to remember</small></span></a>
+      <nav class="desktop-nav" aria-label="主导航"><a href="#invitation">一封邀请</a><a href="#details">婚礼安排</a><a href="#wishes">送上祝福</a></nav>
+      <div class="header-actions"><button class="replay-button" id="replay-opening" data-replay-opening type="button" aria-label="重播婚礼开场"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11a9 9 0 1 1 3 7M3 4v7h7"/></svg><span>重播开场</span></button><button class="button button-outline header-rsvp" type="button" data-open-rsvp>赴约登记 <span aria-hidden="true">↗</span></button><button class="icon-button menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="展开导航"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg></button></div>
+    </div>
+    <nav id="mobile-nav" class="mobile-nav" aria-label="手机导航" hidden><a href="#invitation">一封邀请</a><a href="#details">婚礼安排</a><a href="#wishes">送上祝福</a><button class="mobile-replay" data-replay-opening type="button">重播开场 <span aria-hidden="true">↻</span></button></nav>
+  </header>
+
+  <main id="main">
+    <div class="hero-stage" id="hero-stage"><canvas id="love-particles" aria-hidden="true"></canvas>
+      <button class="motion-toggle" id="toggle-motion" type="button" aria-pressed="false" aria-label="暂停动画效果"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5v14M15 5v14"/></svg><span>动态已开启</span></button><div class="orbital-ring ring-one" aria-hidden="true"></div><div class="orbital-ring ring-two" aria-hidden="true"></div><div class="hero-ghost-word" aria-hidden="true">Forever.</div>
+    <section class="hero container" id="home" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <div class="invitation-eyebrow"><span aria-hidden="true"></span> 一份关于幸福的邀请</div>
+        <p class="hero-english" aria-hidden="true">We’re getting married</p>
+        <h1 id="hero-title" tabindex="-1">以爱之名，<br>共赴余生。</h1>
+        <div class="couple-line"><span class="fine-line" aria-hidden="true"></span><p data-couple-invite>徐华康的婚礼邀请</p></div>
+        <p class="hero-description">人生的重要时刻，<br>想与你一起，慢慢珍藏。</p>
+        <div class="hero-actions"><button class="button button-primary" type="button" data-open-rsvp>写下出席意向 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button><a class="text-link" href="#wishes">送一份祝福 <span aria-hidden="true">♡</span></a></div>
+        <div class="hero-info"><div><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M8 3v4m8-4v4M4 11h16"/></svg><span>婚礼日期<strong data-date-short>待公布</strong></span></div><span class="meta-divider" aria-hidden="true"></span><div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2.3"/></svg><span>婚礼地点<strong data-venue-short>待公布</strong></span></div></div>
+      </div>
+      <div class="hero-art" aria-label="新人婚纱合照，搭配金边相框与酒红封蜡">
+        <div class="art-outline" aria-hidden="true"></div>
+        <div class="arch-panel"><img class="hero-photo" src="assets/wedding-photo.webp" alt="两位新人依偎在一起，身着白色婚纱与黑色西装，手捧白玫瑰" width="1402" height="1122" fetchpriority="high"><div class="photo-signature"><span class="photo-script">Together, always.</span><span class="photo-name" data-couple-short>徐华康的婚礼</span><span class="photo-quote">愿岁月可回首，且以深情共白头。</span></div></div>
+        <div class="wax-seal" aria-hidden="true"><span>囍</span><i></i></div>
+        <div class="art-caption"><span class="little-star" aria-hidden="true">✧</span><span data-art-caption>良辰待定 · 心意已至</span><span class="little-star" aria-hidden="true">✧</span></div>
+      </div>
+      <a class="scroll-note" href="#invitation"><span class="scroll-stem" aria-hidden="true"></span>请柬往下，心意绵长</a>
+    </section>
+
+    </div>
+    <div class="love-ribbon" aria-hidden="true"><div class="love-ribbon-track"><span>Two hearts, one forever. <i>✧</i> <span class="ribbon-couple"><b data-inviter>徐华康</b> · 我们结婚啦</span> <i>✧</i> A love worth celebrating. <i>✧</i> </span><span>Two hearts, one forever. <i>✧</i> <span class="ribbon-couple"><b data-inviter>徐华康</b> · 我们结婚啦</span> <i>✧</i> A love worth celebrating. <i>✧</i> </span></div></div>
+
+    <section class="letter-section" id="invitation" aria-labelledby="letter-title">
+      <div class="letter container scroll-reveal">
+        <svg class="letter-flower" viewBox="0 0 100 90" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1"><path d="M50 77V44M50 66C27 66 22 51 22 51c20-2 28 15 28 15Zm0-9c17 0 26-18 26-18-21 2-26 18-26 18Z"/><path d="M50 45C20 40 26 12 41 19c3-20 24-18 23 0 20-8 25 21-14 26Z"/><path d="M50 44c-12-12-13-20-9-25m9 25c10-15 15-19 14-25"/></g></svg>
+        <p class="section-script">To our dearest</p><h2 id="letter-title">亲爱的家人与朋友</h2>
+        <div class="letter-body"><p>我们即将携手，开启人生的新一程。<br>关于未来的许多美好，都想从这一刻说起。</p><p>诚挚邀请你来到我们的婚礼，<br>把相聚的欢笑，写进这一天的回忆。</p><p>愿喜悦有你，圆满有你。</p></div>
+        <p class="letter-signature"><span data-inviter>徐华康</span><span>敬邀</span></p>
+        <span class="letter-side-note" aria-hidden="true">Two hearts. One beautiful beginning.</span>
+      </div>
+    </section>
+
+    <section class="details-section container section-space" id="details" aria-labelledby="details-title">
+      <div class="details-heading"><p class="section-script">The day we say “I do”</p><h2 id="details-title">为相聚，<br>留一份期待。</h2><p class="section-description">把重要的日子留给爱，<br>把温柔的时光留给每一位到来的你。</p>
+        <div class="venue-note"><span class="detail-label">婚礼时间与地点</span><p data-full-date>良辰待定，敬请期待</p><p class="venue-address" data-full-venue>婚礼地点将在确认后公布</p><div class="venue-actions"><button class="quiet-button" id="calendar-button" type="button" disabled>日期公布后可存入日历</button><a class="quiet-button" id="map-link" href="#details" aria-disabled="true">地点待公布</a></div></div>
+      </div>
+      <div class="schedule-wrap scroll-reveal"><div class="schedule-topline"><span>当天的美好时刻</span><span class="schedule-badge">流程预告</span></div><ol class="schedule" id="schedule-list"></ol><p class="schedule-note">具体流程与时间，以正式公布的信息为准。</p><div class="schedule-flower" aria-hidden="true">❦</div></div>
+    </section>
+
+    <section class="wishes-section" id="wishes" aria-labelledby="wishes-title"><div class="wishes-grid container">
+      <div class="wishes-intro"><p class="section-script">Words from the heart</p><h2 id="wishes-title">把祝福，<br>留在这里。</h2><p class="section-description">每一句真挚的话，<br>都是这场婚礼里，珍贵的一束光。</p><div class="small-envelope" aria-hidden="true"><span class="envelope-line"></span><span class="envelope-heart">♡</span><span class="envelope-note">With love</span></div></div>
+      <div class="wish-surface scroll-reveal"><form id="wish-form"><div class="form-heading"><h3>写一句心里的话</h3><span aria-hidden="true">♡</span></div><label for="wish-name">你的名字</label><input id="wish-name" name="name" autocomplete="name" maxlength="30" placeholder="让我们知道，这份祝福来自你" required><label for="wish-message">你的祝福</label><div class="textarea-wrap"><textarea id="wish-message" name="message" maxlength="280" rows="4" placeholder="愿你们的每一天，都有爱与欢喜……" required aria-describedby="wish-counter"></textarea><span class="character-count" id="wish-counter">0 / 280</span></div><p class="form-error" id="wish-error" role="alert" hidden></p><button class="button button-primary wish-submit" type="submit">留下祝福 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m21 3-7 18-4-7-7-4L21 3Zm0 0L10 14"/></svg></button><p class="form-note" id="wish-storage-note">祝福保存在当前浏览器，可导出分享给新人。</p></form>
+        <div class="wish-wall"><div class="wish-wall-heading"><span id="wish-wall-title">在这里，珍藏心意</span><button class="quiet-button" id="export-wishes" type="button" hidden>导出祝福</button></div><div id="wish-list" aria-live="polite"><p class="empty-wishes">第一份祝福，等你来写。<span>让美好的话，从此刻开始。</span></p></div></div>
+      </div>
+    </div></section>
+
+    <section class="closing-section container" aria-labelledby="closing-title"><span class="closing-seal" aria-hidden="true">囍</span><p class="section-script">A beautiful beginning</p><h2 id="closing-title">这一程，期待与你相见。</h2><p>愿所有的美好，都如约而至。</p><div class="closing-actions"><button class="button button-primary" type="button" data-open-rsvp>写下出席意向</button><button class="button button-outline" id="copy-invitation" type="button">复制邀请文字 <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"/></svg></button></div></section>
+  </main>
+  <footer class="site-footer"><div class="container footer-inner"><span data-footer-name>徐华康的婚礼邀请</span><span class="footer-script">All you need is love.</span><a href="#home">回到开篇 <span aria-hidden="true">↑</span></a></div></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+  <button class="mobile-rsvp button button-primary" type="button" data-open-rsvp hidden>赴约登记 <span aria-hidden="true">♡</span></button>
+
+  <dialog id="rsvp-dialog" class="rsvp-dialog" aria-labelledby="rsvp-title"><button class="icon-button dialog-close" type="button" aria-label="关闭登记" data-close-rsvp><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button><p class="section-script">We’d love to see you</p><h2 id="rsvp-title">期待你的到来</h2><p class="dialog-intro">婚期与地点待公布，你可以先记下出席意向。</p><form id="rsvp-form"><label for="guest-name">你的名字</label><input id="guest-name" name="guestName" maxlength="30" autocomplete="name" required placeholder="怎么称呼你？"><fieldset class="attendance-group"><legend>你的出席意向</legend><label><input type="radio" name="attendance" value="yes" checked><span>期待赴约</span></label><label><input type="radio" name="attendance" value="maybe"><span>还需确认</span></label><label><input type="radio" name="attendance" value="no"><span>遥寄祝福</span></label></fieldset><div id="guest-count-wrap"><label for="guest-count">预计出席人数（含自己）</label><select id="guest-count" name="guestCount"><option value="1">1 位</option><option value="2">2 位</option><option value="3">3 位</option><option value="4">4 位</option><option value="5">5 位</option><option value="6">6 位</option></select></div><label for="guest-note">想说的话 <span class="optional">选填</span></label><textarea id="guest-note" name="note" rows="2" maxlength="160" placeholder="也可以记下饮食偏好或其他安排"></textarea><p class="form-error" id="rsvp-error" role="alert" hidden></p><p class="privacy-note">此预览仅将意向保存在你的设备，尚未发送给新人。保存后可下载登记卡分享。</p><div class="rsvp-actions"><button class="button button-primary" type="submit">保存意向</button><button class="button button-outline" id="download-rsvp" type="button" hidden>下载登记卡</button></div><p id="rsvp-saved-note" class="saved-note" role="status" hidden></p></form></dialog>
+  <dialog class="opening-scene" id="opening-scene" aria-labelledby="opening-title">
+    <div class="curtain curtain-left" aria-hidden="true"></div><div class="curtain curtain-right" aria-hidden="true"></div>
+    <div class="opening-halo" aria-hidden="true"></div><button class="skip-opening" id="skip-opening" type="button">直接看请柬 <span aria-hidden="true">↗</span></button>
+    <div class="opening-content"><span class="opening-kicker">致，亲爱的你</span><span class="opening-monogram" aria-hidden="true">囍</span><p class="opening-script">The beginning of forever.</p><h2 id="opening-title"><span data-inviter>徐华康</span>的婚礼</h2><p class="opening-invite">以爱之名，邀你共赴。</p><button class="open-invitation" id="open-invitation" type="button"><span>开启这份幸福</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button></div>
+    <span class="opening-bottom-note">有些美好，值得盛大开启。</span>
+  </dialog>
+  <noscript><div class="noscript-note">邀请内容可正常阅读；填写祝福与出席意向需要启用 JavaScript。</div></noscript>
+</body>
+</html>
